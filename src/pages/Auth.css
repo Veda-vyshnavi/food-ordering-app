@@ -1,0 +1,102 @@
+/* Auth.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #F8FAFC,
+    #E0F2FE
+  );
+  font-family: 'Poppins', sans-serif;
+}
+
+.auth-card {
+  width: 360px;
+  background: #FFFFFF;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+  border-top: 5px solid #2563EB;
+}
+
+/* ----------------------------------- */
+/* Title */
+/* ----------------------------------- */
+.auth-title {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #0F172A;
+  font-weight: 700;
+  font-size: 26px;
+}
+
+/* ----------------------------------- */
+/* Form */
+/* ----------------------------------- */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #CBD5E1;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* ----------------------------------- */
+/* Button */
+/* ----------------------------------- */
+.auth-btn {
+  padding: 12px;
+  background: linear-gradient(
+    135deg,
+    #2563EB,
+    #38BDF8
+  );
+  color: #F9FAFB;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}
+
+/* ----------------------------------- */
+/* Switch Auth (Login/Register) */
+/* ----------------------------------- */
+.auth-switch {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.auth-switch a {
+  color: #2563EB;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,22 @@
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  background: linear-gradient(
+    135deg,
+    #1F2937,
+    #2563EB
+  );
+
+  color: #F9FAFB;
+  padding: 14px 26px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+
+  animation: slideIn 0.4s ease, fadeOut 0.4s ease 1.6s forwards;
+  z-index: 9999;
+}

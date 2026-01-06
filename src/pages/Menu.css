@@ -1,0 +1,117 @@
+/* Basic font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.menu-page {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* ---------------- Header ---------------- */
+.menu-hero {
+  padding: 2rem;
+  text-align: center;
+  background-color: #1e3a8a;
+  color: white;
+}
+
+.menu-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.menu-subtitle {
+  font-size: 1rem;
+}
+
+/* ---------------- Layout ---------------- */
+.menu-content-wrapper {
+  display: flex;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+/* ---------------- Sidebar ---------------- */
+.menu-sidebar {
+  width: 220px;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.filter-group {
+  margin-bottom: 1.5rem;
+}
+
+.filter-group h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filter-btn {
+  padding: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.filter-btn:hover {
+  background-color: #e0e7ff;
+}
+
+.active-filter {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+/* ---------------- Main Section ---------------- */
+.menu-main-section {
+  flex: 1;
+}
+
+.menu-main-section h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.no-results {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+  .menu-content-wrapper {
+    flex-direction: column;
+  }
+
+  .menu-sidebar {
+    width: 100%;
+  }
+
+  .filter-buttons {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    flex: 1;
+  }
+}
